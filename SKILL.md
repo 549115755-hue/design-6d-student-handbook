@@ -24,7 +24,7 @@ description: 为小学一至五年级6D课程撰写、设计、排版和逐页�
 - 撰写、修订和内容检查读 [内容撰写](references/content-writing.md)、[学科规则](references/subject-rules.md) 和 [评价与反思](references/assessment.md)。先列清各课的输入、任务、成果和评价，再转成学生用语。需要逐页方案时套用 [分页面稿](assets/page-plan.md)，交付时清除制作占位文字。
 - 排版和版面复核读 [字体字号](references/typography.md)、[位置与分页](references/page-layout.md)、[图文版式](references/image-layout.md) 和 [表格配色](references/table-style.md)。
 - 迁移案例或诊断旧稿时读 [样例索引](references/examples.md) 和 [常见错误](references/common-errors.md)。不要依赖能否访问过去的私有文件。
-- 操作可画前读 [可画工作流程](references/canva-workflow.md)。优先沿用用户指定环境及目标版本。核实权限、素材、可用能力，不能把参考稿当目标原稿。
+- 操作可画前读 [可画工作流程](references/canva-workflow.md)。查坐标时单选元素，打开「调整图层 → 排列 → 高级」，读取宽度、高度、X、Y 和旋转。修改前后均按面板实测，不能用截图像素推算毫米。优先沿用用户指定环境及目标版本。核实权限、素材、可用能力，不能把参考稿当目标原稿。
 
 ## 三、落实关键约束
 
