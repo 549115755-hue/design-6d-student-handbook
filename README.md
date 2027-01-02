@@ -2,7 +2,7 @@
 
 把小学一至五年级的教案和课件转成学生能看懂、能动手完成的项目手册。适用于劳动、信息科技、人工智能和跨学科项目。
 
-**[下载学生手册 Skill 安装包](https://github.com/549115755-hue/design-6d-student-handbook/raw/refs/heads/main/design-6d-student-handbook.zip)**
+**[下载学生手册 Skill 安装包](https://github.com/549115755-hue/design-6d-student-handbook/raw/d4ba42a23150d599d772509e4b0457d160909774/design-6d-student-handbook.zip)**
 
 在支持导入 Skill 的工具中上传完整 ZIP。若需手动安装，解压后保留同名文件夹及其子目录。首页的 `SKILL.md` 仅供阅读，完整安装包还包含配套规则、页面模板和检查脚本。
 
